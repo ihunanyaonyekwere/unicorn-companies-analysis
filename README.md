@@ -78,6 +78,9 @@ These slicers allow users to explore company valuations, startup growth, geograp
 
 The report has been published to Power BI Service. A publicly accessible interactive report link is currently unavailable.
 
+[Download the Power BI Project (.pbix)](./unicorn_companies_analytics.pbix?raw=true)
+
+Open the downloaded file using Microsoft Power BI Desktop to explore the report and its interactive visualizations.
 ## Data Cleaning and Transformation
 
 Power Query was used to prepare the dataset for analysis.
